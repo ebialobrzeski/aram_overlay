@@ -13,11 +13,11 @@
     "package": "node scripts/build.mjs && electron-builder --win --publish never"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "electron": "^45.1.0",
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "esbuild": "^0.28.2",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "author": "ebialobrzeski",
   "license": "MIT",
